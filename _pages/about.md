@@ -1,134 +1,34 @@
 ---
+layout: about
+title: about
 permalink: /
-title: ""
-excerpt: "About me"
-author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
+subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+
+profile:
+  align: right
+  image: prof_pic.jpg
+  image_circular: false # crops the image to make it circular
+  more_info: >
+    <p>555 your office number</p>
+    <p>123 your address street</p>
+    <p>Your City, State 12345</p>
+
+selected_papers: true # includes a list of papers marked as "selected={true}"
+social: true # includes social icons at the bottom of the page
+
+announcements:
+  enabled: true # includes a list of news items
+  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
+  limit: 5 # leave blank to include all the news in the `_news` folder
+
+latest_posts:
+  enabled: true
+  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
+  limit: 3 # leave blank to include all the blog posts
 ---
 
-About me
-======
-I am currently a short term scholar in the robotics institute of <b>Carnegie Mellon University</b> and with great pleasure under the guidance of Prof.Changliu Liu. I obtained my bachelor’s degree at Department of Automation, <b>Tsinghua University</b>, mentored by Prof.Jiwen Lu and Prof.Chao Shang.
+Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
-My research interests lies in <b>Human-Robot Collaboration</b>, <b>Learning</b>, <b>Optimization</b>, <b>Control</b>, and <b>Computer Vision</b>.
+Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
 
-I really enjoy the feeling when I am turning my ideas into reality and creating new things. I am strongly aiming at pursuing a <b>Ph.D. degree</b>, where I can get an opportunity to explore further and make meaningful contributions.
-
-
-Education
-------
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
-<style type="text/css">
-*{padding:0;margin:0;}
-.media{width:100%;margin:0 auto;border:0 solid #ccc;padding:10px 0;}
-.media:after{clear:both;display:block;width:0;height:0;content:""}
-.pull-left{float:left;border:0 solid #ccc}
-.pull-left img{width:75px;}
-.media-body{width:70%;float:left;margin-left:10px;}
-</style>
-
-<div class="media">
-    <span class="pull-left"><img src="images/thu.png" width="75px" height="75px"/></span>
-    <div class="media-body">
-        <div><span style="font-weight: bold">B.E. Automation</span></div>
-        <div>Tsinghua University, 2023</div>
-    </div>
-</div>
-
-Work Experiences
-------
-<div class="media">
-    <span class="pull-left"><img src="images/thu.png" width="75px" height="75px"/></span>
-    <div class="media-body">
-        <div><span style="font-weight: bold">Intern</span></div>
-        <div>Information Processing Institute</div>
-        <div>Tsinghua University, 2021-2022</div>
-    </div>
-</div>
-
-<div class="media">
-    <span class="pull-left"><img src="images/thu.png" width="75px" height="75px"/></span>
-    <div class="media-body">
-        <div><span style="font-weight: bold">Intern</span></div>
-        <div>National Engineering Lab for Neuromodulation</div>
-        <div>Tsinghua University, 2022-2023</div>
-    </div>
-</div>
-
-<div class="media">
-    <span class="pull-left"><img src="images/CMU.png" width="75px" height="75px"/></span>
-    <div class="media-body">
-        <div><span style="font-weight: bold">Intern</span></div>
-        <div>Intelligent Control Lab</div>
-        <div>Carnegie Mellon Univeristy, 2023</div>
-    </div>
-</div>
-
-Publications
-------
-<style>
-.pub_title{font-size:16px;}
-.pub_author{font-size:16px;}
-.pub_journal{font-size:16px;}
-.subtitle{ 
-    font-size:16px;           
-    width: 100%;  
-    height: 40px; 
-    text-align:center     
-} 
-</style>
-
-Also see my [Google Scholar Profile](https://scholar.google.com/citations?user=f_lK1RYAAAAJ&hl=en).
-
-<table>
-
-<tr>
-<td><img class="proj_thumb" src="images/TIP2022graph.png" width="350px" alt=""/>&nbsp;</td>
-<td><div class="pub_title"> R<b>ecovering Realistic Details for
-Magnification-Arbitrary Image Super-Resolution</b> </div>
-<div class="pub_author"> Cheng Ma, <b>Peiqi Yu</b>, Jiwen Lu, Jie Zhou.# </div>
-<div class="pub_journal"><i><b>IEEE Transactions on Image Processing</b>, 2022</i> [<a href="https://ieeexplore.ieee.org/abstract/document/9776607">Paper</a>]</div>
-</td>
-</tr>
-
-</table>
-
-Academic Awards
-------
-
- * Scholarship for Acacademic Excellence, Tsinghua University
- * Scholarship for Science&Technology Excellence, Tsinghua University
- * Third Price in The Challenge Cup, Tsinghua University
- * Third Prize in the Electronics Design Competition, Tsinghua University
-
-Technical Skills
-------
-
-### Languages & Libraries
-
-[![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)]()
-[![](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)]()
-[![](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)]()
-[![](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)]()
-[![](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)]()
-
-[![](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white)]()
-[![](https://img.shields.io/badge/Rospy-22314E?style=for-the-badge&logo=ros&logoColor=white)]()
-[![](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)]()
-[![](https://img.shields.io/badge/Jupiter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)]()
-[![](https://img.shields.io/badge/Scikit%20learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)]()
-
-### Software & Hardware
-[![](https://img.shields.io/badge/Mujuco-412991?style=for-the-badge&logo=mujuco&logoColor=white)]()
-[![](https://img.shields.io/badge/Openai%20Gym-0081A5?style=for-the-badge&logo=openaigym&logoColor=white)]()
-[![](https://img.shields.io/badge/Ros-22314E?style=for-the-badge&logo=ros&logoColor=white)]()
-
-[![](https://img.shields.io/badge/Kinova-1A1F6C?style=for-the-badge&logo=kinova&logoColor=white)]()
-[![](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=Raspberry%20Pi&logoColor=white)]()
-
-### Systems
-[![](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)]()
-[![](https://img.shields.io/badge/Windows-0067B8?style=for-the-badge&logo=windows%2011&logoColor=white)]()
-
+Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
